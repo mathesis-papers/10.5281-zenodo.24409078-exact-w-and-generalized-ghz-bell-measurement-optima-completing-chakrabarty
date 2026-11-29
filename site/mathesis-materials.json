@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "w-state-bsm-optimum",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/w-state-bsm-optimum",
-  "site_url": "https://papers.trureturing.org/w-state-bsm-optimum/",
   "doi": "10.5281/zenodo.24409079",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/w-state-bsm-optimum",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/w-state-bsm-optimum/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "w-state-bsm-optimum"
 }
